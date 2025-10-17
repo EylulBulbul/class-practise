@@ -1,0 +1,19 @@
+
+while True:
+
+ işlem = input("""(Top:+, çik:-, çarp:x, böl:/)
+yapilacak işlem: """)
+ a = float(input("ilk sayı: "))
+ b = float(input("ikinci sayı: "))
+
+ if işlem == "+":
+     print("sonuç: "+str(a+b))
+
+ elif işlem == "-":
+     print("sonuç: "+str(a-b))
+
+ elif işlem == "x":
+     print("sonuç: "+str(a*b))
+
+ elif işlem == "/":
+     print("sonuç: "+str(a/b))

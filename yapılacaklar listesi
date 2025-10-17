@@ -1,0 +1,17 @@
+liste = []
+
+while True:
+    seçim = input("""(1:listele, 2:ekle, 3:sil)
+ Ne yapmak istersiniz: """)
+
+
+    if seçim == "1":
+     print(liste)
+
+    elif seçim == "2":
+     liste.append(input("Görev ekle: "))
+    
+    
+    if seçim == "3":
+     liste.remove(input("Görevi sil: "))
+    

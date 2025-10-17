@@ -1,0 +1,26 @@
+Number= int(input("Your Number: "))
+a = 55
+if Number == a:
+    print("Well Done!")
+elif Number <= a:
+    print("Go Up!")
+elif Number >= a:
+    print("Go Down!")   
+c = ""
+while len(c) == 0:
+    c = input("Try Again: ")
+
+d = None
+while not d:
+    d = input("Try Again: ")
+    
+
+
+
+
+
+
+
+          
+
+
